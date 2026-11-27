@@ -16,4 +16,7 @@ res[]
 n = min(len(a), len(b))
 i = 0
 while i < n:
-    
+    res.append(a[i])
+    res.append(b[i])
+    i += 1
+return res    
