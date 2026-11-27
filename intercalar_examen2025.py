@@ -11,6 +11,10 @@ Ejemplo:
 >>> intercalar([1,3], [2,4,6])
 [1,2,3,4,6]
 """
+<<<<<<< HEAD
+=======
+
+>>>>>>> bbfa34490c4ace306654b603f04b81baeb1d0b72
 def inercalar(a: list, b: list) -> list
     res = []
     n = min(len(a), len(b))
