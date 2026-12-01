@@ -1,0 +1,17 @@
+"""
+Diseñar una función pura recursiva llamada evaluar_arbol  con la siguiente signatura:
+
+evaluar_arbol(exp: list) -> int
+
+que reciba un árbol sintáctico representado mediante listas anidadas, donde cada nodo interno es una cadena que representa una operación a realizar("+", "-", o "*") y sus hijos son números enteros o más subárboles.
+
+La función debe evaluar completamente el árbol y devolver el resultado numérico.
+
+Ejemplo:
+
+>>> evaluar_arbol(["+", ["*", 2, 3], 5])
+11
+"""
+
+def evaluar_arbol(exp: list) -> int:
+    
