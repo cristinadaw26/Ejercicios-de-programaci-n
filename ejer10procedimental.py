@@ -20,6 +20,7 @@ penalizacion=0) -> float:
         raise ValueError('Faltan notas para calcular')
     nota_examen = peso_examen * notas_practicas[-1]
     peso_practica = 1.0 - peso_examen
-    sum(notas_practicas[:-1])
-
+    cant_practicas = len(notas_practicas) -1
+    nota_practicas = sum(notas_practicas[:-1]) * peso_practica / cant_practicas
+    return round(nota_practicas + nota_examen - penalizacion, 2)
     
