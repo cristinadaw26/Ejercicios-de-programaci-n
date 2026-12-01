@@ -1,0 +1,8 @@
+"""Escribir una función calcular_nota_final(peso_examen, *notas_practicas,
+penalizacion=0) 
+que reciba:
+
+- peso_examen: un float entre 0.0 y 1.0 (por ejemplo, 0.6 representa el 60 % de la nota).
+- notas_practicas: una cantidad variable de notas numéricas (entre 0 y 10). La última nota recibida en *notas_practicas corresponde siempre a la nota del
+examen, y las anteriores a las prácticas.
+- penalizacion: parámetro opcional por palabra clave (por defecto vale 0) que se resta directamente a la nota calculada."""
