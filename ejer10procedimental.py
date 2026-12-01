@@ -8,9 +8,17 @@ examen, y las anteriores a las prácticas.
 - penalizacion: parámetro opcional por palabra clave (por defecto vale 0) que se resta directamente a la nota calculada."""
 
 def calcular_calcular_nota_final(peso_examen, *notas_practicas,
-penalizacion=0):
+penalizacion=0) -> float:
+    """
+    calcula la nota final a partir de notas de prácticas y examen.
+    
+    >>> calcular_nota_final(0.5, 2.0, 4.0, 9.0)
+    6.0 
+    """
+    
     print(peso_examen)
     print(notas_practicas)
     print(penalizacion)
     
+
     
