@@ -32,4 +32,5 @@ def test_disparar(capsys):
     disparar(t,1,3)
     
     captura = capsys.readouterr()
-    assert captura.out == '¡Tocado!'
+    assert captura.out == '¡Tocado!\n'
+    assert t[1][3] == 'X'
