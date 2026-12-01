@@ -11,7 +11,11 @@ Ejemplo:
 
 >>> evaluar_arbol(["+", ["*", 2, 3], 5])
 11
+
+>>> evaluar_arbol(["+", ["-", 4, ["*", 2, 3]], 5])
+3
 """
 
-def evaluar_arbol(exp: list) -> int:
-    
+def evaluar_arbol(exp: list|int) -> int:
+    if type(exp) == int:
+        return exp
