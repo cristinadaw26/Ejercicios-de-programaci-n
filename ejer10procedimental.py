@@ -16,9 +16,10 @@ penalizacion=0) -> float:
     6.0 
     """
     
-    print(peso_examen)
-    print(notas_practicas)
-    print(penalizacion)
-    
+    if len(notas_practicas) < 2:
+        raise ValueError('Faltan notas para calcular')
+    nota_examen = peso_examen * notas_practicas[-1]
+    peso_practica = 1.0 - peso_examen
+    sum(notas_practicas[:-1])
 
     
