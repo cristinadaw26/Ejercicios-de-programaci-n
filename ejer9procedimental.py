@@ -11,19 +11,25 @@ Si están fuera de los límites del tablero, imprime "Coordenada incorrecta".
 Si hay "B", lo cambia a "X" e imprime "¡Tocado!".
 Si hay "~", lo cambia a "O" e imprime "Agua". Si ya se había disparado ahí ("X" o "O"), imprime "Ya disparaste aquí"
 """
-
-def disparar(tablero, fila, columna):
-
-    if fila < 0 or fila >= len(tablero) or columna < 0 or columna >= len(tablero[fila]):
+def disparar(tablero: list[list[str]], fila: int, columna: int) -> None:
+    """Simula un tablero del juego hundir la flota"""
+    try:
+        celda = tablero[fila][columna]
+        match celda:
+            case 'B':
+                tablero[fila][columna] = 'X'
+                print('¡Tocado!')
+            case '~':
+                tablero[fila][columna] = '0'
+                print('Agua')
+            case _:
+                print("ya disparaste aquí")
+    except IndexError:
         print("Coordenada incorrecta")
-
-    elif tablero[fila][columna] == "B":
-        tablero[fila][columna] = "X"
-        print("¡Tocado!")
-
-    elif tablero[fila][columna] == "~":
-        tablero[fila][columna] = "O"
-        print("Agua")
-
-    else:
-        print("Ya disparaste aquí")
+        
+def test_disparar(capsys):
+    t = [['~', 'B','~','~'], ['~', 'B', '~', 'B'],['~', '0', '~', 'X'], ['0','~', '~ ', '~']]
+    disparar(t,1,3)
+    
+    captura = capsys.readouterr()
+    assert captura.out == '¡Tocado!'
