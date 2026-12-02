@@ -19,6 +19,7 @@ Ejemplo:
 def evaluar_arbol(exp: list|int) -> int:
     if type(exp) == int:
         return exp
+    op0, op1, op2 = exp
     op1 = evaluar_arbol(op1)
     op2 = evaluar_arbol(op2)
     match op:
