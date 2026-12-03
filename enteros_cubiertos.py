@@ -1,0 +1,1 @@
+def enteros_cubiertos(lista: list)
