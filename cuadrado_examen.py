@@ -1,4 +1,8 @@
+ HEAD
 """def cuadrado(n: int) -> list[list[int]]:
+=======
+def cuadrado(n: int) -> list[list[int]]:
+20d57f22f73fca0ace6a800c3e52ebad2b01bb36
     lista = []
     i = 1
     j = 2
@@ -8,6 +12,7 @@
         lista.append(i)
         i += 1
         print(lista)
+HEAD
     while j <= n: # Calcula las demás filas"""
         
 def cuadrado(n: int) -> list[list[int]]:
@@ -23,3 +28,7 @@ def cuadrado(n: int) -> list[list[int]]:
     return res
 
     
+
+    while j <= n: # Calcula las demás filas
+    
+20d57f22f73fca0ace6a800c3e52ebad2b01bb36
