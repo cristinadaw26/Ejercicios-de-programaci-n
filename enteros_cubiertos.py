@@ -1,1 +1,2 @@
-def enteros_cubiertos(lista: list)
+def enteros_cubiertos(lista: list[tuple[int, int]]) -> int:
+    
