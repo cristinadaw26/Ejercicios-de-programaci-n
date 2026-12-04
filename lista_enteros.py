@@ -1,4 +1,5 @@
 """
+def particiones_crecientes(xs: list[int]) -> list[list[int]]:
 Recibe una lista de enteros y la divide en una lista de sublistas, donde cada sublista sea una lista estrictamente creciente máxima.
 
 Restricciones:
@@ -8,6 +9,8 @@ Restricciones:
 - No modificar la lista original.
 """
 def particiones_crecientes(xs: list[int]) -> list[list[int]]:
+    """Recibe una lista de enteros y la divide en una lista de sublistas, donde cada sublista sea una lista estrictamente creciente máxima."""
+    
     resultado: list[list[int]] = []
     i = 0
 
