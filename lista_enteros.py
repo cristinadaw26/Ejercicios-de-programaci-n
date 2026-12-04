@@ -24,5 +24,5 @@ def particiones_crecientes(xs: list[int]) -> list[list[int]]:
     return resultado
 
 
-particiones_crecientes([1, 3, 5, 2, 4, 4, 7])  
+print(particiones_crecientes([1, 3, 5, 2, 4, 4, 7])) 
 # [[1, 3, 5], [2, 4], [4, 7]]
