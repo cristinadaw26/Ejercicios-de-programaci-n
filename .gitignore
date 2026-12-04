@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,4 +222,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+>>>>>>> 35740b2c9d0c1b1c5604decd3dff44374f1e3b27
 *.iso
