@@ -26,4 +26,26 @@ def clasificar_notas(estudiantes: list[tuple[str, float]])-> list[tuple[str, lis
         i += 1
     return [('Susp', susp), ('Apob', aprob), ('Sob', sob)]
 
+# Anagramas
+
+def son_anagramas(palabra1: str, palabra2: str) -> bool:
+    palabra1 = sorted(list(''.join(palabra1.lower().split())))
+    palabra2 = sorted(list(''.join(palabra2.lower().split())))
+    return palabra1 == palabra2
     
+# Matriz triangular superior
+
+def es_triangular_superior(matriz:list[list[int]]) -> bool:
+    i = 0			# Cuenta las filas
+    while i < len(matriz):
+        j = o		# Cuenta las columnas
+        while j < len(matriz[i]):
+            if i == j:
+                break
+            if matriz[i][j] != 0:
+                return Flase
+            j += 1
+        i += 1
+    return True
+    
+""" Opción B"""
