@@ -79,4 +79,50 @@ def evaluar_postfija(expresion: str) -> int:
         i += 1
     return pila.pop()
 
-          
+# Mezcla ordenada (pura y recursiva)
+
+def mezclar_ordenadas(list1: list[int], list2: list[int]) -> list[int]:
+    if list1 == []:			# Caso base
+        return list2[:]		# "[:] Crea una copia de list2 en este caso"
+    if list2 == []:
+        return list1[:]		#Caso base
+    if list1[0] <= list2[0]:
+        return [list1[0]] + mezclar_ordenadas(list1[1:], list2)
+    return [list2[0]] + mezclar_ordenadas(list1, list2[1:])
+
+# Rotar lista
+
+def rotar(lista: list, k: int) -> list:
+    if lista == []:
+        return []
+    res = lista[:]
+    if k > 0:
+        while k > 0:
+            e  =  res.pop()
+            res.insert(0, e)		# Operación mutante
+            k -= 1
+    else:
+        while k < 0:
+            e = res.pop(0)
+            res.append(e)
+            k += 1
+    return res
+
+# 
+
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
