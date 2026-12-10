@@ -108,7 +108,18 @@ def rotar(lista: list, k: int) -> list:
             k += 1
     return res
 
-# 
+# Paridad alternante
+
+def es_alternante(secuencia:list[int]) -> bool:
+    
+    if len(secuencia) <= 1:
+        return True
+    while i < len(secuencia)  - 1:
+        if secuencia[i] % 2 == secuencia[i + 1] % 2:
+            return False
+        i += 1
+    return True
+    
 
         
     
