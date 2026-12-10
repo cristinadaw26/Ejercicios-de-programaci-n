@@ -49,3 +49,34 @@ def es_triangular_superior(matriz:list[list[int]]) -> bool:
     return True
     
 """ Opción B"""
+
+# Evaluar postfija
+
+def evaluar_postfija(expresion: str) -> int:
+    pila = []
+    exp = expresion.split()
+    i = 0
+    while i < pila:
+        token = exp[i]
+        match token:
+            case '+':
+                op1 = pila.pop()
+                op2 = pila.pop()
+                res = op1 + op2
+                pila.append(res)
+            case '-':
+                op1 = pila.pop()
+                op2 = pila.pop()
+                res = op1 - op2
+                pila.append(res)
+            case '*':
+                op1 = pila.pop()
+                op2 = pila.pop()
+                res = op1 * op2
+                pila.append(res)
+            case '_':
+                pila.append(int(token))
+        i += 1
+    return pila.pop()
+
+          
