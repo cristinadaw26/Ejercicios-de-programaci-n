@@ -67,7 +67,7 @@ def evaluar_postfija(expresion: str) -> int:
             case '-':
                 op1 = pila.pop()
                 op2 = pila.pop()
-                res = op1 - op2
+                res = op2 - op1
                 pila.append(res)
             case '*':
                 op1 = pila.pop()
